@@ -1,0 +1,9 @@
+Scenario                                           Tok/day   Daily$   Month$    M+20%   RPM      TPM  Checks(RPM/TPM/Day/Mon)  Verdict
+Baseline                                         3,000,000     1.44    43.20    51.84    36   54,000  P/P/P/R                 REVISE
+More users (requests/day 2000 -> 3000)           4,500,000     2.16    64.80    77.76    36   54,000  P/P/R/R                 REVISE
+Longer context (input 1200 -> 2400)              5,400,000     2.16    64.80    77.76    36   97,200  P/P/R/R                 REVISE
+Longer answers (output 300 -> 600)               3,600,000     2.16    64.80    77.76    36   64,800  P/P/R/R                 REVISE
+Traffic spike (peak RPM 30 -> 55)                3,000,000     1.44    43.20    51.84    66   99,000  R/P/P/R                 REVISE
+Higher price model (3x rates)                    3,000,000     4.32   129.60   155.52    36   54,000  P/P/R/R                 REVISE
+Reduce prompt size (input 1200 -> 800)           2,200,000     1.20    36.00    43.20    36   39,600  P/P/P/P                 WITHIN
+Cache 30% of calls (requests/day 2000 -> 1400)   2,100,000     1.01    30.24    36.29    36   54,000  P/P/P/P                 WITHIN
