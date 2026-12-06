@@ -26,3 +26,5 @@ These are real pretrained tokenizers with different vocabularies and training da
 (GPT-2 is mainly English; mBERT and XLM-R are multilingual), so token-count
 differences reflect both the method and the vocabulary, not the algorithm alone.
 A lower token count does not by itself mean a better tokenizer.
+##Author
+Salman
