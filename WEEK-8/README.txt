@@ -1,4 +1,4 @@
-WEEK 7 - GENERATIVE AI PROGRAMMING PRACTICAL
+WEEK 8 - GENERATIVE AI PROGRAMMING PRACTICAL
 Scaled Dot-Product Attention and Multi-Head Attention using PyTorch
 
 Run:
